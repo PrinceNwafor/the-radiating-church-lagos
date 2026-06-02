@@ -5,7 +5,6 @@ community raising godly influencers who radiate the light of Christ.
 
 - **Lead Pastor & Founder:** Pastor Samson Odegbami
 - **Co-Founder & Co-Pastor:** Pastor Ifeoluwa Odegbami
-- **Pastor:** Pastor Joyce Damilola-Dada
 - **Sundays:** 9:45 AM · Watercress Event Center, Allen, Ikeja, Lagos
 - **Instagram:** [@trc_lagos](https://www.instagram.com/trc_lagos)
 
